@@ -1,0 +1,22 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 50 9.2"
+  width="50mm"
+  height="9.2mm"
+>
+  <g stroke-width="0.1" stroke="black" fill="none">
+    <!-- change heights to 9.1 -->
+
+    <rect x="0" y="0" width="6.1" height="1.6" rx="0.4" ry="0.4"/>
+
+    <rect x="8" y="0" width="6.1" height="1.6" rx="0.4" ry="0.4"/>
+
+    <rect x="16" y="0" width="6.1" height="1.6" rx="0.4" ry="0.4"/>
+
+    <rect x="24" y="0" width="6.1" height="1.6" rx="0.4" ry="0.4"/>
+
+    <rect x="32" y="0" width="6.1" height="1.6" rx="0.4" ry="0.4"/>
+
+    <rect x="40" y="0" width="6.1" height="1.6" rx="0.4" ry="0.4"/>
+  </g>
+</svg>
